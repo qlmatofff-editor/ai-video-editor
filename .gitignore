@@ -1,0 +1,17 @@
+.venv/
+node_modules/
+__pycache__/
+.env
+.env.*
+inputs/
+outputs/
+previews/
+audio/
+assets/
+transcripts/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.pt
+*.onnx
