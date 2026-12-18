@@ -1,0 +1,3 @@
+# Agent instructions
+
+Build a modular video editing pipeline for vertical Reels. Default output: 1080x1920, 30 fps, H.264/AAC MP4. Use FFmpeg for editing, Whisper or Faster Whisper for timed transcription, OpenCV for frame analysis, Remotion for graphics, Blender headless for 3D. Run setup.sh in the environment setup phase with network access. Test actual rendering and transcription separately; do not claim success from imports alone. Check CPU, RAM, disk, GPU and browser dependencies. Prefer CPU-compatible defaults. Keep source media, credentials and model weights out of Git. Preserve originals and allow staged previews and revisions. Report failures and resource limits.
